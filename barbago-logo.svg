@@ -1,12 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-labelledby="title">
   <title id="title">BarbaGo — barbería</title>
   <rect width="640" height="260" rx="24" fill="#080909"/>
-  <g fill="none" stroke="#E3C16F" stroke-linecap="round" stroke-linejoin="round" stroke-width="7">
-    <path d="M111 73 58 31M111 73 52 120M111 73l18-48a12 12 0 1 1 15 13l-33 35Zm0 0 44 42a12 12 0 1 1-14 14l-30-56Z"/>
-    <path d="m217 41-66 109 29 18 66-109-29-18Zm-59 109-24 50-3-55"/>
-    <circle cx="134" cy="145" r="10"/>
-    <path d="M183 167 159 204l-2-57"/>
+  <g fill="none" stroke="#E3C16F" stroke-linecap="round" stroke-linejoin="round" stroke-width="9">
+    <circle cx="61" cy="197" r="24"/>
+    <circle cx="116" cy="211" r="24"/>
+    <path d="m80 180 57-42M126 184l14-46M138 141 65 49 48 63l78 90M146 138 190 45l19 11-49 99"/>
+    <circle cx="143" cy="139" r="7" fill="#E3C16F" stroke="none"/>
   </g>
-  <text x="287" y="133" fill="#E3C16F" font-family="Georgia,serif" font-size="70" font-weight="700" letter-spacing="-3">BarbaGo</text>
-  <text x="292" y="174" fill="#D5F2E8" font-family="Arial,sans-serif" font-size="15" letter-spacing="5">BARBERÍA · MONTEVIDEO</text>
+  <g stroke="#E3C16F" stroke-linecap="round" stroke-linejoin="round" stroke-width="9">
+    <path d="m240 132 56-75 24 16-56 77-24-18Z" fill="#E3C16F"/>
+    <path d="m263 157 60 58-20 17-73-63" fill="none"/>
+    <circle cx="264" cy="151" r="8" fill="#E3C16F"/>
+  </g>
+  <text x="350" y="142" fill="#E3C16F" font-family="Georgia,serif" font-size="84" font-weight="700" letter-spacing="-4">BarbaGo</text>
+  <text x="359" y="184" fill="#D5F2E8" font-family="Arial,sans-serif" font-size="17" letter-spacing="5">BARBERÍA · MONTEVIDEO</text>
 </svg>
