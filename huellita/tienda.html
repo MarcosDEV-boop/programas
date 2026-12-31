@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="es-UY">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#4FA6E4">
+  <meta name="description" content="Estructura de muestra de la tienda HUELLITA. Catálogo, precios y condiciones de compra pendientes de confirmar.">
+  <title>Tienda | HUELLITA · Maqueta</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/site-shared.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body class="page-bg-huellita">
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="brand" href="index.html"><strong>HUELLITA</strong><small>Maqueta de clínica veterinaria</small></a>
+      <nav class="primary-nav" aria-label="Navegación principal">
+        <a href="index.html">Portada</a>
+        <a href="agenda.html">Agenda</a>
+        <a href="urgencias.html">Urgencias</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="contacto.html">Contacto</a>
+        <details class="nav-more">
+          <summary>Más</summary>
+          <div class="nav-panel">
+            <a href="como-llegar.html">Cómo llegar</a>
+            <a href="estudios.html">Estudios y laboratorio</a>
+            <a href="prevencion.html">Prevención</a>
+            <a href="domicilio.html">Visitas a domicilio</a>
+            <a href="especialidades.html">Especialidades</a>
+            <a href="tienda.html" aria-current="page">Tienda</a>
+            <a href="equipo.html">Nuestro equipo</a>
+          </div>
+        </details>
+      </nav>
+    </div>
+  </header>
+  <main class="page-main shop-page">
+    <div class="shop-section-nav" id="shopTabs" role="tablist" aria-label="Secciones de la tienda">
+      <button id="shop-tab-buy" type="button" role="tab" aria-selected="true" aria-controls="shop-panel-buy" tabindex="0">Compras y marcas</button>
+      <button id="shop-tab-popular" type="button" role="tab" aria-selected="false" aria-controls="shop-panel-popular" tabindex="-1">Productos y reseñas</button>
+      <button id="shop-tab-cart" type="button" role="tab" aria-selected="false" aria-controls="shop-panel-cart" tabindex="-1">Carrito y WhatsApp <span class="shop-cart-count" id="shopCartCount" aria-label="0 productos">0</span></button>
+    </div>
+    <section class="shop-hero" aria-labelledby="shopTitle">
+      <div class="shop-hero-copy">
+        <h1 class="page-heading" id="shopTitle">Tienda HUELLITA</h1>
+        <p class="page-lede">Productos, promociones y precios de muestra para enseñar la estructura. Todo el contenido de ejemplo es ficticio y no está disponible para compra.</p>
+        <button class="button" type="button" data-shop-open-tab="shop-tab-popular">Ver productos</button>
+      </div>
+      <figure class="shop-hero-figure">
+        <img src="assets/alimento-mascotas.jpg" alt="Alimento servido en un plato, imagen ilustrativa" fetchpriority="high">
+        <figcaption>Imagen ilustrativa; no representa un producto disponible.</figcaption>
+      </figure>
+    </section>
+    <p class="shop-demo-alert"><strong>Contenido de demostración:</strong> productos, marcas, importes y promociones son ejemplos inventados; no son ofertas reales ni vigentes.</p>
+
+    <section class="shop-tab-panel" id="shop-panel-buy" role="tabpanel" aria-labelledby="shop-tab-buy" tabindex="0">
+      <section class="shop-section" id="shop-info" aria-labelledby="shopInfoTitle">
+        <div class="shop-section-heading">
+          <div>
+            <h2 id="shopInfoTitle">Información de compra</h2>
+          </div>
+          <p>Estos datos se completarán con la información real de HUELLITA.</p>
+        </div>
+        <div class="shop-info-list">
+          <article>
+            <h3>Envíos</h3>
+            <p>Ejemplo: cobertura local. Zona, costo y plazo reales pendientes.</p>
+          </article>
+          <article>
+            <h3>Retiro</h3>
+            <p>Opción de muestra. Dirección y horario reales pendientes.</p>
+          </article>
+          <article>
+            <h3>Pagos</h3>
+            <p>Medios de pago de ejemplo; condiciones reales pendientes.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="shop-section" id="shop-brands" aria-labelledby="shopBrandsTitle">
+        <div class="shop-section-heading">
+          <div>
+            <h2 id="shopBrandsTitle">Marcas de ejemplo</h2>
+          </div>
+          <p>Selecciona una para ver sus productos de muestra.</p>
+        </div>
+        <div class="shop-brand-list" aria-label="Marcas de ejemplo">
+          <button type="button" data-shop-brand="demo-01" aria-pressed="false">Marca demo 01</button>
+          <button type="button" data-shop-brand="demo-02" aria-pressed="false">Marca demo 02</button>
+          <button type="button" data-shop-brand="demo-03" aria-pressed="false">Marca demo 03</button>
+          <button type="button" data-shop-brand="demo-04" aria-pressed="false">Marca demo 04</button>
+        </div>
+      </section>
+
+      <section class="shop-section" id="shop-promotions" aria-labelledby="shopPromotionsTitle">
+        <div class="shop-section-heading">
+          <div>
+            <h2 id="shopPromotionsTitle">Promociones y destacados</h2>
+          </div>
+        </div>
+        <div class="shop-promo-demo">
+          <p class="shop-demo-label">Promoción de ejemplo · no vigente</p>
+          <h3>10% de muestra en una selección para mascotas</h3>
+          <p>Descuento, fechas y condiciones inventados solo para enseñar el diseño.</p>
+        </div>
+        <button class="shop-promo-link" type="button" data-shop-open-tab="shop-tab-popular">Ver productos destacados</button>
+      </section>
+
+      <section class="shop-section" id="shop-faq" aria-labelledby="shopFaqTitle">
+        <div class="shop-section-heading">
+          <div>
+            <h2 id="shopFaqTitle">Preguntas frecuentes</h2>
+          </div>
+        </div>
+        <div class="shop-faq-list">
+          <details>
+            <summary>¿Los productos y precios son reales?</summary>
+            <p>No. Son contenido ficticio para mostrar cómo funcionaría la tienda.</p>
+          </details>
+          <details>
+            <summary>¿Puedo hacer un pedido desde esta página?</summary>
+            <p>No se envían pedidos. Puedes preparar un borrador de ejemplo, pero el WhatsApp real todavía no está configurado.</p>
+          </details>
+          <details>
+            <summary>¿Cómo se confirmarán envíos y pagos?</summary>
+            <p>Las condiciones se actualizarán cuando HUELLITA confirme sus opciones reales.</p>
+          </details>
+        </div>
+      </section>
+    </section>
+
+    <section class="shop-tab-panel" id="shop-panel-popular" role="tabpanel" aria-labelledby="shop-tab-popular" tabindex="0" hidden>
+      <section class="shop-section" id="shop-categories" aria-labelledby="shopCategoriesTitle">
+        <div class="shop-section-heading">
+          <div>
+            <h2 id="shopCategoriesTitle">Categorías populares</h2>
+          </div>
+          <p>Estas categorías son una propuesta inicial y se pueden cambiar.</p>
+        </div>
+        <ul class="shop-categories">
+          <li><button type="button" data-shop-category="perros" aria-pressed="false">Alimentación para perros</button></li>
+          <li><button type="button" data-shop-category="gatos" aria-pressed="false">Alimentación para gatos</button></li>
+          <li><button type="button" data-shop-category="accesorios" aria-pressed="false">Accesorios</button></li>
+          <li><button type="button" data-shop-category="cuidado" aria-pressed="false">Higiene y cuidado</button></li>
+        </ul>
+      </section>
+
+      <section class="shop-section" id="shop-products" aria-labelledby="shopProductsTitle">
+        <div class="shop-section-heading">
+          <div>
+            <h2 id="shopProductsTitle">Productos populares y destacados</h2>
+          </div>
+          <p>Las etiquetas, marcas y precios son ejemplos ficticios, no datos de ventas.</p>
+        </div>
+        <div class="shop-filters" role="search" aria-label="Buscar y filtrar productos de demostración">
+          <label>
+            Buscar
+            <input id="shopSearch" type="search" placeholder="Producto o categoría" autocomplete="off">
+          </label>
+          <label>
+            Categoría
+            <select id="shopCategory">
+              <option value="all">Todas</option>
+              <option value="perros">Perros</option>
+              <option value="gatos">Gatos</option>
+              <option value="accesorios">Accesorios</option>
+              <option value="cuidado">Higiene y cuidado</option>
+            </select>
+          </label>
+          <label>
+            Marca
+            <select id="shopBrand">
+              <option value="all">Todas</option>
+              <option value="demo-01">Marca demo 01</option>
+              <option value="demo-02">Marca demo 02</option>
+              <option value="demo-03">Marca demo 03</option>
+              <option value="demo-04">Marca demo 04</option>
+            </select>
+          </label>
+          <label>
+            Precio de muestra
+            <select id="shopPriceFilter">
+              <option value="all">Todos</option>
+              <option value="under-500">Menos de UYU 500</option>
+              <option value="500-999">UYU 500 a 999</option>
+              <option value="1000-plus">UYU 1.000 o más</option>
+            </select>
+          </label>
+          <label>
+            Ordenar
+            <select id="shopSort">
+              <option value="featured">Destacados</option>
+              <option value="low-high">Precio: menor a mayor</option>
+              <option value="high-low">Precio: mayor a menor</option>
+            </select>
+          </label>
+          <button class="shop-filter-reset" id="shopResetFilters" type="button">Limpiar filtros</button>
+        </div>
+        <p class="shop-result-count" id="shopResultCount" aria-live="polite"></p>
+        <div class="shop-product-grid">
+          <article class="shop-product" data-category="perros" data-brand="demo-01" data-brand-label="Marca demo 01" data-price="1290">
+            <div class="shop-product-art">Foto de muestra</div>
+            <p class="shop-product-badge">Destacado · demo</p>
+            <p class="shop-demo-label">Marca demo 01</p>
+            <h3>Alimento para perro adulto</h3>
+            <p class="shop-price">UYU 1.290 <span>precio ficticio</span></p>
+            <details class="shop-product-details">
+              <summary>Ver detalles</summary>
+              <p>Presentación y composición de ejemplo; confirmar con el catálogo real.</p>
+            </details>
+            <button type="button" class="shop-add-button" data-add-to-cart aria-label="Agregar alimento para perro adulto al carrito">Agregar al carrito</button>
+          </article>
+          <article class="shop-product" data-category="gatos" data-brand="demo-02" data-brand-label="Marca demo 02" data-price="890">
+            <div class="shop-product-art">Foto de muestra</div>
+            <p class="shop-product-badge">Popular · demo</p>
+            <p class="shop-demo-label">Marca demo 02</p>
+            <h3>Alimento para gato</h3>
+            <p class="shop-price">UYU 890 <span>precio ficticio</span></p>
+            <details class="shop-product-details">
+              <summary>Ver detalles</summary>
+              <p>Presentación y composición de ejemplo; confirmar con el catálogo real.</p>
+            </details>
+            <button type="button" class="shop-add-button" data-add-to-cart aria-label="Agregar alimento para gato al carrito">Agregar al carrito</button>
+          </article>
+          <article class="shop-product" data-category="accesorios" data-brand="demo-03" data-brand-label="Marca demo 03" data-price="490">
+            <div class="shop-product-art">Foto de muestra</div>
+            <p class="shop-product-badge">Popular · demo</p>
+            <p class="shop-demo-label">Marca demo 03</p>
+            <h3>Juguete para mascotas</h3>
+            <p class="shop-price">UYU 490 <span>precio ficticio</span></p>
+            <details class="shop-product-details">
+              <summary>Ver detalles</summary>
+              <p>Material y medidas de ejemplo; confirmar con el catálogo real.</p>
+            </details>
+            <button type="button" class="shop-add-button" data-add-to-cart aria-label="Agregar juguete para mascotas al carrito">Agregar al carrito</button>
+          </article>
+          <article class="shop-product" data-category="cuidado" data-brand="demo-04" data-brand-label="Marca demo 04" data-price="750">
+            <div class="shop-product-art">Foto de muestra</div>
+            <p class="shop-product-badge">Destacado · demo</p>
+            <p class="shop-demo-label">Marca demo 04</p>
+            <h3>Artículo de higiene para mascotas</h3>
+            <p class="shop-price">UYU 750 <span>precio ficticio</span></p>
+            <details class="shop-product-details">
+              <summary>Ver detalles</summary>
+              <p>Contenido y presentación de ejemplo; confirmar con el catálogo real.</p>
+            </details>
+            <button type="button" class="shop-add-button" data-add-to-cart aria-label="Agregar artículo de higiene para mascotas al carrito">Agregar al carrito</button>
+          </article>
+        </div>
+        <p class="shop-empty" id="shopNoResults" hidden>No hay productos de muestra que coincidan con esos filtros.</p>
+      </section>
+
+      <section class="shop-section" id="shop-reviews" aria-labelledby="shopReviewsTitle">
+        <div class="shop-section-heading">
+          <div>
+            <h2 id="shopReviewsTitle">Opiniones por producto y marca</h2>
+          </div>
+          <p>Reseñas ilustrativas; no son opiniones de clientes reales.</p>
+        </div>
+        <div class="shop-review-grid">
+          <article class="shop-review-demo">
+            <p class="shop-review-subject">Alimento para perro adulto · Marca demo 01</p>
+            <p class="shop-review-rating">Valoración de ejemplo: 5/5</p>
+            <p>Texto de muestra para enseñar dónde aparecería una reseña verificada del producto.</p>
+            <span>Cliente de demostración · reseña ficticia</span>
+          </article>
+          <article class="shop-review-demo">
+            <p class="shop-review-subject">Marca demo 02 · opinión de marca</p>
+            <p class="shop-review-rating">Valoración de ejemplo: 4/5</p>
+            <p>Texto de muestra para enseñar dónde aparecería una opinión autorizada sobre la marca.</p>
+            <span>Cliente de demostración · reseña ficticia</span>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <section class="shop-tab-panel" id="shop-panel-cart" role="tabpanel" aria-labelledby="shop-tab-cart" tabindex="0" hidden>
+      <section class="shop-section shop-cart-section" id="shop-cart" aria-labelledby="shopCartTitle">
+        <div class="shop-section-heading">
+          <div>
+            <h2 id="shopCartTitle">Tu carrito</h2>
+          </div>
+          <p>Agrega varios productos, cambia cantidades o quita artículos antes de preparar tu consulta.</p>
+        </div>
+        <p class="shop-cart-empty" id="shopCartEmpty">Tu carrito está vacío. Agrega productos desde la pestaña de productos populares.</p>
+        <ul class="shop-cart-list" id="shopCartItems" aria-label="Productos en el carrito"></ul>
+        <dl class="shop-cart-summary">
+          <div>
+            <dt>Subtotal de muestra</dt>
+            <dd id="shopCartSubtotal">UYU 0</dd>
+          </div>
+          <div>
+            <dt>Envío</dt>
+            <dd id="shopCartShipping">A confirmar</dd>
+          </div>
+          <div class="shop-cart-total">
+            <dt>Total estimado</dt>
+            <dd id="shopCartTotal">UYU 0</dd>
+          </div>
+        </dl>
+        <p class="shop-cart-status" id="shopCartStatus" role="status" aria-live="polite">Los productos y precios del carrito son ficticios y solo se guardan mientras esta página está abierta.</p>
+        <div class="shop-inquiry-actions">
+          <button class="shop-whatsapp-demo" id="shopPrepareMessage" type="button" disabled>Preparar borrador para WhatsApp</button>
+          <button class="shop-clear-button" id="shopClearCart" type="button" disabled>Vaciar carrito</button>
+        </div>
+        <label class="shop-message-label" for="shopMessage" hidden>Vista previa del mensaje</label>
+        <textarea id="shopMessage" rows="7" readonly hidden></textarea>
+        <p class="shop-message-note">El número de WhatsApp aún no está configurado. El borrador no abre WhatsApp, no se envía y no se guarda.</p>
+      </section>
+    </section>
+
+    <p class="notice"><strong>Maqueta:</strong> catálogo, marcas, reseñas, precios y carrito son de demostración; no hay stock real, pagos ni pedidos activos.</p>
+  </main>
+  <nav class="mobile-dock" aria-label="Navegación móvil">
+    <a href="index.html">Inicio</a>
+    <a href="agenda.html">Agenda</a>
+    <a href="servicios.html">Servicios</a>
+    <a href="contacto.html">Contacto</a>
+    <details class="nav-more">
+      <summary>Más</summary>
+      <div class="nav-panel">
+        <a href="urgencias.html">Urgencias</a>
+        <a href="como-llegar.html">Cómo llegar</a>
+        <a href="estudios.html">Estudios y laboratorio</a>
+        <a href="prevencion.html">Prevención</a>
+        <a href="domicilio.html">Visitas a domicilio</a>
+        <a href="especialidades.html">Especialidades</a>
+        <a href="tienda.html" aria-current="page">Tienda</a>
+        <a href="equipo.html">Nuestro equipo</a>
+      </div>
+    </details>
+  </nav>
+  <footer class="site-footer">
+    Sitio demostrativo; no representa una clínica operativa.
+    <nav class="footer-links" aria-label="Enlaces legales">
+      <a href="privacidad.html">Privacidad</a>
+      <a href="cookies.html">Cookies</a>
+      <a href="aviso-legal.html">Aviso legal</a>
+      <a href="terminos.html">Términos</a>
+      <a href="panel-demo.html">Panel de demostración</a>
+      <button type="button" data-open-cookie-settings>Preferencias de cookies</button>
+    </nav>
+  </footer>
+</body>
+</html>

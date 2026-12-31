@@ -1,0 +1,15 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VeterinaryCare",
+  "name": "[COMPLETAR: nombre legal o comercial real]",
+  "url": "[COMPLETAR: URL pública HTTPS]",
+  "telephone": "[COMPLETAR: teléfono de atención]",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "[COMPLETAR: calle y número]",
+    "addressLocality": "[COMPLETAR: ciudad o localidad]",
+    "addressRegion": "[COMPLETAR: departamento]",
+    "postalCode": "[COMPLETAR: código postal]",
+    "addressCountry": "UY"
+  }
+}

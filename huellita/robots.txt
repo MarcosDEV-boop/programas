@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://marcosdev-boop.github.io/programas/huellita/sitemap.xml
